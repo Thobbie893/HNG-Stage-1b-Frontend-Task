@@ -1,0 +1,102 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: poppins;
+}
+
+.time{
+    text-align: center;
+}
+
+.profile-card-container{
+    width: 25%;
+    height: 1000px;
+    border: 1px solid black;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2%;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.avatar{
+    width: 80%;
+    height: 250px;
+    margin: 8%;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.name{
+    text-align: center;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.short-bio{
+    margin-inline: 8%;
+    text-align: center;
+    font-size: 12px;
+}
+
+section{
+    margin: 8%;
+    
+}
+
+h4{
+    text-align: center;
+}
+
+.hobbies{
+    text-align: center;
+    margin-top: 8px;
+}
+
+.facebook-icon, .linkedin-icon, .X-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.instagram-icon{
+    width: 26px;
+    height: 26px;
+}
+
+.social-media-links{
+    list-style: none;
+    text-decoration: none;
+    margin: 8%;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.dislikes{
+    text-align: center;
+}
+
+ul li{
+    font-size: 12px;
+}
+
+.time-icon{
+    width: 16px;
+    height: 16px;
+    margin-block: 1%;
+}
+
+.time{
+    display: flex;
+    gap: 8px;
+    margin-left: 8%;
+    align-items: center;
+}
